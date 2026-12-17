@@ -402,45 +402,70 @@ async function post(path, d) {
   });
   if (!res.ok) throw Error(path);
   if (path === "voice") return res.arrayBuffer();
-  let result = await res.json();
-  if (path === "ask" && result.notes) sync(result.notes);
-  return path === "listen" || path === "ask" ? result.text : result;
+  const result = await res.json();
+  return path === "listen" ? result.text : result;
 }
-async function ask(q) {
-  if (!q.trim()) return;
-  audio();
-  interrupt();
-  let token = run,
-    i = who;
-  show("Вы · " + q + "   /   GPT отвечает…");
-  try {
-    let text = await post("ask", { q, i, history, share });
-    if (token !== run) return;
-    history.push(
-      { user: q },
-      { speaker: share || i > 1 ? data[i].name : "Проект " + (i + 1), text },
-    );
-    history = history.slice(-16);
-    show((share ? "" : "Демо · ") + data[i].name + " · " + text);
-    let buffer = await ctx.decodeAudioData(await post("voice", { i, text }));
-    if (token !== run) return;
+function speakerLabel(i) {
+  return share || i > 1 ? data[i].name : "Проект " + (i + 1);
+}
+async function speakTurn(token, i, text) {
+  if (token !== run) return;
+  who = i;
+  history.push({ speaker: speakerLabel(i), text });
+  history = history.slice(-16);
+  show((share ? "" : "Демо · ") + data[i].name + " · " + text);
+  const signal = controller.signal;
+  const buffer = await ctx.decodeAudioData(await post("voice", { i, text }));
+  if (token !== run) return;
+  await new Promise((resolve) => {
     source = ctx.createBufferSource();
     source.buffer = buffer;
     source.connect(ctx.destination);
     active = i;
+    signal.addEventListener("abort", resolve, { once: true });
     source.onended = () => {
+      signal.removeEventListener("abort", resolve);
       if (run === token) {
         active = -1;
         source = null;
         draw();
       }
+      resolve();
     };
     source.start();
     draw();
+  });
+}
+async function ask(q) {
+  if (!q.trim()) return;
+  audio();
+  interrupt();
+  const token = run;
+  show("Вы · " + q + "   /   GPT отвечает…");
+  let answered = false;
+  try {
+    const result = await post("ask", { q, i: who, history, share });
+    if (token !== run) return;
+    if (result.notes) sync(result.notes);
+    const i = result.speaker ?? who;
+    answered = true;
+    history.push({ user: q });
+    if (result.handoff && i !== 2) {
+      try {
+        await speakTurn(
+          token,
+          2,
+          "Передаю слово. " + data[i].name + ", прошу.",
+        );
+      } catch {
+        if (token !== run) return;
+      }
+    }
+    await speakTurn(token, i, result.text);
   } catch (e) {
     if (token === run)
       show(
-        caption.includes(data[i].name)
+        answered
           ? caption + " (без звука)"
           : "GPT недоступен. Проверьте вход в Codex и соединение.",
       );

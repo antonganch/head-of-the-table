@@ -33,6 +33,12 @@ Substitute your installed Python executable in the third command. Wait for the r
 
 Dot records assignments locally. Review the notebook for transcription or interpretation errors. No external task execution, scheduling or project synchronization is included.
 
+## Pass the floor by voice
+
+Enable the microphone once. Address a participant by name, or ask Dot to choose the responsible lead. For example, try **«Дот, передай слово новичку»** for a spoken introduction, or **«Пусть новичок сам ответит»** for a direct answer to the previous question. Follow-ups stay with the last speaker. A reference like **«Дот, запиши задачу новичку»** keeps Dot in charge of the notebook.
+
+GPT selects a speaker and drafts the reply in one turn. A handoff can contain one introduction and one answer. Interrupting the introduction cancels the queued reply. Speech recognition can mishear names, especially non-Russian ones. Try a Russian project name, the text field or the avatar if that happens.
+
 ## Meta Quest 3
 
 Enable developer mode and USB debugging on your headset. Install Android platform tools on the Mac. Connect a data cable and accept the headset authorization prompt. With the server running, run these commands on the Mac.

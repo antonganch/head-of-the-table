@@ -2,20 +2,36 @@
   "type": "object",
   "additionalProperties": false,
   "properties": {
-    "text": { "type": "string" },
-    "project": { "type": "string" },
+    "text": {
+      "type": "string"
+    },
+    "project": {
+      "type": "string"
+    },
     "tasks": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
         "properties": {
-          "owner": { "type": "integer", "enum": [0, 1, 2, 3] },
-          "task": { "type": "string" }
+          "owner": {
+            "type": "integer",
+            "enum": [0, 1, 2, 3]
+          },
+          "task": {
+            "type": "string"
+          }
         },
         "required": ["owner", "task"]
       }
+    },
+    "speaker": {
+      "type": "integer",
+      "enum": [0, 1, 2, 3]
+    },
+    "handoff": {
+      "type": "boolean"
     }
   },
-  "required": ["text", "project", "tasks"]
+  "required": ["text", "project", "tasks", "speaker", "handoff"]
 }

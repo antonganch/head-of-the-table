@@ -1,5 +1,11 @@
 # Project journal
 
+## 0.2.0 · 2026-12-17
+
+- Added voice and text addressing, contextual speaker selection and moderator handoffs.
+- Kept follow-up questions with the last speaker. Interrupting Dot cancels a pending handoff.
+- Added tests for direct replies and moderator introductions.
+
 ## 0.1.0 · 2026-12-17
 
 - Built a Three.js meeting room with desktop and WebXR controls.
