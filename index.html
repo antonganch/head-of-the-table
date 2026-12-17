@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Head of the Table · Утренняя планёрка</title
+  ><link rel="stylesheet" href="style.css" />
+  <header>
+    <strong>◒ &nbsp; Head of the Table</strong><span>Утренняя планёрка</span
+    ><button id="ledger">Поручения</button
+    ><button id="sources">Источники</button><button id="move">К окну ↗</button
+    ><button id="vr" disabled>Войти в VR</button>
+  </header>
+  <dialog id="consent">
+    <h2>Разговор с GPT</h2>
+    <p>
+      На компьютере остаётся звук. Для ответов в GPT через ваш вход ChatGPT
+      отправляются текст вопроса и до 16 последних реплик и блокнот выбранного
+      режима. Расходуется лимит Codex.
+    </p>
+    <p>
+      При нажатии на персонажа включается микрофон до выключения. Название
+      проекта и поручения сохраняются на компьютере отдельно по режимам.
+    </p>
+    <p>Разрешить также отправлять два снимка ваших проектов?</p>
+    <button id="real">Да, с данными проектов</button>
+    <button id="demo">Только вымышленные факты</button>
+  </dialog>
+  <dialog id="book">
+    <form method="dialog"><button>Закрыть</button></form>
+    <h2>Поручения</h2>
+    <div></div>
+  </dialog>
+  <main>
+    <section id="caption"></section>
+    <nav>
+      <button id="p0">● &nbsp;Echo</button><button id="p1">● &nbsp;Atlas</button
+      ><button id="p2">Дот</button><button id="p3">Новичок</button
+      ><button id="report">▶ &nbsp;Отчёт</button
+      ><button id="mic">Включить микрофон</button
+      ><button id="stop">■ &nbsp;Стоп</button>
+    </nav>
+    <form>
+      <input
+        maxlength="1000"
+        placeholder="Спросите о проекте или уточните ответ…"
+        autocomplete="off"
+      /><button>Отправить ↑</button>
+    </form>
+    <small
+      >GPT через Codex · Микрофон слушает до выключения · WASD и мышь для
+      прогулки</small
+    >
+  </main>
+  <dialog id="facts">
+    <button id="close">Закрыть</button>
+    <h2>Снимки проектов</h2>
+  </dialog>
+  <script type="module" src="app.js"></script>
+</html>

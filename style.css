@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #162831;
+  color: white;
+  font: 15px system-ui;
+  overflow: hidden;
+}
+canvas {
+  display: block;
+  touch-action: none;
+}
+header,
+main,
+dialog {
+  position: fixed;
+  background: #10222bee;
+  box-shadow: 0 10px 40px #01192c30;
+  border: 1px solid #ffffff28;
+  border-radius: 22px;
+  backdrop-filter: blur(18px);
+  padding: 12px;
+  color: white;
+}
+header,
+nav,
+form {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+header {
+  top: 20px;
+  left: 3%;
+  right: 3%;
+}
+strong {
+  font-size: 21px;
+  margin: 0 16px;
+  color: #fff1c9;
+}
+header span {
+  margin-right: auto;
+  color: #ccd8da;
+}
+button,
+input {
+  font: inherit;
+  border: 0;
+  border-radius: 13px;
+  padding: 11px 15px;
+  background: #ffffff12;
+  color: white;
+}
+button {
+  cursor: pointer;
+  font-weight: 550;
+}
+button:hover {
+  background: #ffffff32;
+}
+button:disabled {
+  opacity: 0.45;
+}
+main {
+  width: min(670px, 96vw);
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+nav button {
+  flex: auto;
+}
+form {
+  margin: 9px 0;
+}
+input {
+  flex: 1;
+  min-width: 0;
+}
+input::placeholder,
+small {
+  color: #b6c8cb;
+}
+small {
+  display: block;
+  text-align: center;
+}
+#p0 {
+  color: #ffbb92;
+}
+#p1,
+a {
+  color: #74ecdd;
+}
+.on {
+  box-shadow: inset 0 0 0 2px currentColor;
+}
+#report,
+form button,
+#mic.live {
+  background: #ffdda9;
+  color: #162831;
+}
+#caption:not(:empty) {
+  padding: 5px 10px 15px;
+  line-height: 1.4;
+}
+dialog {
+  max-width: min(600px, 92vw);
+  line-height: 1.5;
+  padding: 25px;
+}
+dialog::backdrop {
+  background: #03172780;
+}
+#close {
+  float: right;
+}
+@media (max-width: 800px) {
+  header span,
+  small {
+    display: none;
+  }
+  strong {
+    margin-right: auto;
+  }
+  button,
+  input {
+    padding: 9px;
+    font-size: 12px;
+  }
+  nav,
+  header {
+    flex-wrap: wrap;
+  }
+  header,
+  main {
+    padding: 7px;
+  }
+}
+main {
+  width: min(840px, 96vw);
+}
+nav {
+  flex-wrap: wrap;
+}
+nav button {
+  max-width: 195px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}

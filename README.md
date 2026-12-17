@@ -1,0 +1,55 @@
+# Head of the Table
+
+Chair a morning briefing in a 3D boardroom. Point at a project lead, ask for an update, interrupt halfway through, then ask Dot to record who owns the next step. Give the newcomer a project and their new name will be above their seat when you return.
+
+[Connect your ChatGPT account](docs/chatgpt.md) · [Project journal](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
+
+![Four participants in a seaside boardroom](docs/room.jpg)
+
+**Early prototype for personal use.** The interface, speech recognition and voices are currently Russian. Documentation is in English. Tested on Apple Silicon with Python 3.9.6 and desktop Chrome. Quest 3 is the target headset. Immersive controls, microphone echo and frame rate still need hardware validation.
+
+## Run locally
+
+Use a Mac with Git, Python 3.9–3.11, Node.js, curl and FFmpeg on PATH. On an Apple Silicon Mac with Homebrew you can install prerequisites with `brew install python@3.11 node ffmpeg git`. Follow the [ChatGPT setup guide](docs/chatgpt.md) before starting. Review the model terms below before downloading.
+
+```sh
+git clone https://github.com/antonganch/head-of-the-table.git
+cd head-of-the-table
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python setup_models.py
+python server.py
+```
+
+Substitute your installed Python executable in the third command. Wait for the ready message, then open [the boardroom](http://127.0.0.1:8787). Choose **Только вымышленные факты** for fictional examples. The model downloads total about 183 MiB before extraction. Subsequent starts only need the virtual environment and server command. Stop with Ctrl+C.
+
+## Chair your first meeting
+
+1. Click an avatar or nameplate. This requests microphone access and starts continuous listening. The participant will greet you. Use the name buttons and text field for a quiet session.
+2. Ask Dot **«Дот, запиши новичку задачу придумать слоган»** to assign the newcomer a tagline. Click the newcomer and say **«Твой проект называется Листопад. Что тебе поручено?»** to name the project and check their assignment.
+3. Speak over an answer to interrupt. **Стоп** stops playback. Turn the microphone off separately. Headphones help prevent feedback. Allow several seconds for each GPT turn.
+4. Open **Поручения** to review the notebook. Reload and choose the same data mode to restore the project and tasks. The conversation itself resets. Use WASD and mouse drag to explore.
+
+Dot records assignments locally. Review the notebook for transcription or interpretation errors. No external task execution, scheduling or project synchronization is included.
+
+## Meta Quest 3
+
+Enable developer mode and USB debugging on your headset. Install Android platform tools on the Mac. Connect a data cable and accept the headset authorization prompt. With the server running, run these commands on the Mac.
+
+```sh
+adb devices -l
+adb -d reverse tcp:8787 tcp:8787
+```
+
+Open http://127.0.0.1:8787 in Quest Browser, choose the data mode, grant microphone access and select **Войти в VR**. Aim and pull the trigger to address a participant. Squeeze the grip to interrupt. Use a thumbstick for virtual movement while staying physically stationary. Keep the Mac awake and connected. To disconnect, close the tab and run `adb -d reverse --remove tcp:8787`.
+
+## Use your own projects
+
+Copy `data.json` to `.local/projects.json`. Keep exactly two entries. Edit their names, dates, fact lists and optional source links. Restart the server. The local UI reads this file in either mode. The project mode sends the snapshots to GPT. Demo mode substitutes fictional facts. Never enter secrets in the room.
+
+Each mode stores a separate plaintext notebook in `.local/` as `demo-notes.json` or `meeting-notes.json`. Stop the server before editing or moving those files. Back them up if needed. Keep the server on loopback. Any local process or device with access to the forwarded port could use the service. Only connect a trusted headset.
+
+## License and dependencies
+
+Original code is [MIT licensed](LICENSE). Bundled Three.js 0.160.1 retains its [MIT notice](THREE-LICENSE). The separate downloads have their own terms. Review [Vosk models](https://alphacephei.com/vosk/models), [Silero Models](https://github.com/snakers4/silero-models) and [OpenAI terms](https://openai.com/policies/terms-of-use/) before use, especially for commercial deployments. No model weights, credentials or subscription are included. The setup script checks download hashes. Only load trusted PyTorch packages as they can execute code.

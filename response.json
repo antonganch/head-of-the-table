@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "text": { "type": "string" },
+    "project": { "type": "string" },
+    "tasks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "owner": { "type": "integer", "enum": [0, 1, 2, 3] },
+          "task": { "type": "string" }
+        },
+        "required": ["owner", "task"]
+      }
+    }
+  },
+  "required": ["text", "project", "tasks"]
+}
