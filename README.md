@@ -2,7 +2,11 @@
 
 Chair a morning briefing in a 3D boardroom. Point at a project lead, ask for an update, interrupt halfway through, then ask Dot to record who owns the next step. Give the newcomer a project and their new name will be above their seat when you return.
 
-[Connect your ChatGPT account](docs/chatgpt.md) · [Project journal](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
+[Connect your ChatGPT account](docs/chatgpt.md) · [Development diary](docs/diary.md) · [Changelog](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
+
+**[Watch Episode 01 on YouTube · The first VR meeting](https://youtu.be/Q3pcuhw2Nks)** · 9 min
+
+The meeting is in Russian. For English subtitles, turn on **CC**, then choose **Settings → Subtitles/CC → Auto-translate → English**. YouTube generates the captions and translation automatically.
 
 ![Four participants in a seaside boardroom](docs/room.jpg)
 
