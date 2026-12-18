@@ -4,9 +4,13 @@ Chair a morning briefing in a 3D boardroom. Point at a project lead, ask for an 
 
 [Connect your ChatGPT account](docs/chatgpt.md) · [Development diary](docs/diary.md) · [Changelog](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
 
-**[Watch Episode 01 on YouTube · The first VR meeting](https://youtu.be/Q3pcuhw2Nks)** · 9 min
+**[Watch Episode 02 · The second VR meeting](https://youtu.be/jfLmGC8PsoI)** · 9:07
 
-The meeting is in Russian. For English subtitles, turn on **CC**, then choose **Settings → Subtitles/CC → Auto-translate → English**. YouTube generates the captions and translation automatically.
+[04:37 · What changed in the room?](https://youtu.be/jfLmGC8PsoI?t=277) · [06:15 · Can I pick up my coffee?](https://youtu.be/jfLmGC8PsoI?t=375) · [Episode 01](https://youtu.be/Q3pcuhw2Nks)
+
+Episode 02 shows an experimental six-person room on Meta Quest 3. The [v0.2.0 release](https://github.com/antonganch/head-of-the-table/releases/tag/v0.2.0) has four participants.
+
+Both meetings are in Russian. For English subtitles on YouTube, turn on **CC** and choose **Settings → Subtitles/CC → Auto-translate → English**. YouTube translates the automatic Russian captions.
 
 ![Four participants in a seaside boardroom](docs/room.jpg)
 

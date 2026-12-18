@@ -2,6 +2,18 @@
 
 [Project home](../README.md) · [Released changes](../CHANGELOG.md)
 
+## December 18, 2026 · Can I pick up my coffee?
+
+[Watch Episode 02 · The second VR meeting](https://youtu.be/jfLmGC8PsoI) · 9:07
+
+The conversation is in Russian. For English subtitles, turn on **CC** and choose **Settings → Subtitles/CC → Auto-translate → English**. YouTube translates the automatic Russian captions.
+
+The first meeting raised a question about seeing your own body in VR. In the second, the chair has hands. At [06:15](https://youtu.be/jfLmGC8PsoI?t=375), a cup of coffee puts them to the test. You can see your hands, but you cannot pick up the cup.
+
+For a wider view, start at [04:37](https://youtu.be/jfLmGC8PsoI?t=277). The experimental room in the recording seats six AI colleagues. The [public v0.2.0 release](https://github.com/antonganch/head-of-the-table/releases/tag/v0.2.0) still has four.
+
+One question from the episode is easy to test in the public version. What will the team remember tomorrow? In [fictional mode](../README.md#chair-your-first-meeting), give the newcomer a task, check the notebook, then reload and choose the same mode. Compare the saved task with the answer you get when you ask about it. The notebook persists locally. The conversation starts fresh.
+
 ## December 17, 2026 · Who gets the next question?
 
 [Watch Episode 01 · Four AI colleagues in a VR meeting](https://youtu.be/Q3pcuhw2Nks)
