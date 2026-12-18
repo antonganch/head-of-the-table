@@ -8,7 +8,7 @@ Chair a morning briefing in a 3D boardroom. Point at a project lead, ask for an 
 
 [04:37 · What changed in the room?](https://youtu.be/jfLmGC8PsoI?t=277) · [06:15 · Can I pick up my coffee?](https://youtu.be/jfLmGC8PsoI?t=375) · [Episode 01](https://youtu.be/Q3pcuhw2Nks)
 
-Episode 02 shows an experimental six-person room on Meta Quest 3. The [v0.2.0 release](https://github.com/antonganch/head-of-the-table/releases/tag/v0.2.0) has four participants.
+Episode 02 shows an experimental six-person room on Meta Quest 3. The [v0.2.0 release](https://github.com/antonganch/head-of-the-table/releases/tag/v0.2.0) has four participants. [Try a question without a microphone](#run-locally).
 
 Both meetings are in Russian. For English subtitles on YouTube, turn on **CC** and choose **Settings → Subtitles/CC → Auto-translate → English**. YouTube translates the automatic Russian captions.
 
@@ -27,10 +27,21 @@ python3.11 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python setup_models.py
-python server.py
 ```
 
-Substitute your installed Python executable in the third command. Wait for the ready message, then open [the boardroom](http://127.0.0.1:8787). Choose **Только вымышленные факты** for fictional examples. The model downloads total about 183 MiB before extraction. Subsequent starts only need the virtual environment and server command. Stop with Ctrl+C.
+Use your installed Python executable in place of `python3.11` if needed. The model downloads total about 183 MiB before extraction.
+
+### Start the server
+
+Check the default port with `lsof -nP -iTCP:8787 -sTCP:LISTEN`. If it shows no listener, run `python server.py`. Leave Terminal open. The server prints its ready message **before** it tries to open the port. Check for errors before opening [the boardroom](http://127.0.0.1:8787).
+
+If the port is busy or you see `Address already in use`, leave the existing service alone. For a desktop session, check port 18647 with `lsof -nP -iTCP:18647 -sTCP:LISTEN`. If free, run `ROOM_PORT=18647 python server.py` and open [the alternate boardroom address](http://127.0.0.1:18647). The Quest steps below assume port 8787.
+
+Stop the server with Ctrl+C. Next time, open the repository folder in Terminal, run `source .venv/bin/activate` and repeat the server step.
+
+### Ask your first question
+
+Choose **Только вымышленные факты** (fictional facts only). With the default data, click the **Atlas** button in the toolbar and paste **«Сколько мест осталось на экскурсию?»** into the text field. Press Enter. A Russian reply saying three places are left confirms the connection to ChatGPT. A local greeting alone does not. If the reply never arrives, see [connection troubleshooting](docs/chatgpt.md#troubleshooting).
 
 ## Chair your first meeting
 

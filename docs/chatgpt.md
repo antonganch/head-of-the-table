@@ -4,10 +4,9 @@ The computer running the room hosts the Codex CLI. The headset connects to that 
 
 ## Sign in on the host computer
 
-Open Terminal under the same operating system account that will start the server.
+Open Terminal under the same operating system account that will start the server. If you already have the Codex CLI, check its version and sign-in status below. If the shell cannot find `codex`, install it with `npm install -g @openai/codex` and repeat the checks.
 
 ```sh
-npm install -g @openai/codex
 codex --version
 codex login status
 ```
@@ -24,7 +23,7 @@ The following check consumes a small amount of your Codex allowance.
 codex exec --ephemeral --skip-git-repo-check -s read-only "Reply with only OK. Do not use tools."
 ```
 
-After you receive OK, follow the [local setup steps](../README.md#run-locally). Start with the fictional mode. Ask **«Сколько мест осталось на экскурсию?»**. The expected answer is three places. The greeting is generated locally and works independently of account access. A meaningful answer to your question verifies the connection.
+After you receive OK, follow the [local setup steps](../README.md#run-locally). Then [ask your first question](../README.md#ask-your-first-question) to verify that the room can use the CLI. This sends a second request using the signed-in account.
 
 ## What leaves your computer
 
