@@ -2,6 +2,18 @@
 
 [Project home](../README.md) · [Released changes](../CHANGELOG.md)
 
+## December 19, 2026 · What happens when you turn the cup upside down?
+
+[Watch Episode 03 · Who hired Lena?](https://youtu.be/5s2bMSnWHIs) · 10:57
+
+The conversation is in Russian. For English subtitles, turn on **CC** and choose **Settings → Subtitles/CC → Auto-translate → English**. YouTube translates the automatic Russian captions.
+
+Watch the same cup across two meetings. In [Episode 02 at 06:15](https://youtu.be/jfLmGC8PsoI?t=375), the chair can see both hands but cannot pick up the coffee. In [Episode 03 at 06:01](https://youtu.be/5s2bMSnWHIs?t=361), the cup comes off the table. The next experiment is to turn it upside down.
+
+Another request from the previous meeting has turned into a button on the desk. [Who hired Lena?](https://youtu.be/5s2bMSnWHIs?t=502) The chair asks around before [pressing the button](https://youtu.be/5s2bMSnWHIs?t=545).
+
+Both the cup interaction and the button are experiments. In [v0.2.0](https://github.com/antonganch/head-of-the-table/releases/tag/v0.2.0), Dot can [record an assignment](../README.md#chair-your-first-meeting) in a local notebook. Recording the request does not carry it out.
+
 ## December 18, 2026 · Can I pick up my coffee?
 
 [Watch Episode 02 · The second VR meeting](https://youtu.be/jfLmGC8PsoI) · 9:07

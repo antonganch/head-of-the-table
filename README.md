@@ -4,13 +4,13 @@ Chair a morning briefing in a 3D boardroom. Point at a project lead, ask for an 
 
 [Connect your ChatGPT account](docs/chatgpt.md) · [Development diary](docs/diary.md) · [Changelog](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
 
-**[Watch Episode 02 · The second VR meeting](https://youtu.be/jfLmGC8PsoI)** · 9:07
+**[Watch Episode 03 · Who hired Lena?](https://youtu.be/5s2bMSnWHIs)** · 10:57 · [Episode 02](https://youtu.be/jfLmGC8PsoI) · [Episode 01](https://youtu.be/Q3pcuhw2Nks)
 
-[04:37 · What changed in the room?](https://youtu.be/jfLmGC8PsoI?t=277) · [06:15 · Can I pick up my coffee?](https://youtu.be/jfLmGC8PsoI?t=375) · [Episode 01](https://youtu.be/Q3pcuhw2Nks)
+[06:01 · Can you spill the coffee?](https://youtu.be/5s2bMSnWHIs?t=361) · [08:22 · Who hired the new assistant?](https://youtu.be/5s2bMSnWHIs?t=502)
 
-Episode 02 shows an experimental six-person room on Meta Quest 3. The [v0.2.0 release](https://github.com/antonganch/head-of-the-table/releases/tag/v0.2.0) has four participants. [Try a question without a microphone](#run-locally).
+The interactive coffee cup and the assistant button appear in an experimental Quest 3 build. In the [four-person v0.2.0 release](https://github.com/antonganch/head-of-the-table/releases/tag/v0.2.0), you can [try a question without a microphone](#run-locally) or [ask Dot to pass the floor](#pass-the-floor-by-voice).
 
-Both meetings are in Russian. For English subtitles on YouTube, turn on **CC** and choose **Settings → Subtitles/CC → Auto-translate → English**. YouTube translates the automatic Russian captions.
+All three meetings are in Russian. For English subtitles on YouTube, turn on **CC** and choose **Settings → Subtitles/CC → Auto-translate → English**. YouTube translates the automatic Russian captions.
 
 ![Four participants in a seaside boardroom](docs/room.jpg)
 
