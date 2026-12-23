@@ -4,19 +4,22 @@ Chair a morning briefing in a 3D boardroom. Point at a project lead, ask for an 
 
 [Connect your ChatGPT account](docs/chatgpt.md) · [Development diary](docs/diary.md) · [Changelog](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
 
-**[Watch Episode 03 · Who hired Lena?](https://youtu.be/5s2bMSnWHIs)** · 10:57 · [Episode 02](https://youtu.be/jfLmGC8PsoI) · [Episode 01](https://youtu.be/Q3pcuhw2Nks)
+## How the room evolved
 
-[06:01 · Can you spill the coffee?](https://youtu.be/5s2bMSnWHIs?t=361) · [08:22 · Who hired the new assistant?](https://youtu.be/5s2bMSnWHIs?t=502)
+| 01 · Four robots | 02 · Six AI colleagues | 03 · Hands at work |
+| :--- | :--- | :--- |
+| [![Four robot avatars around a green table](docs/episode-01.jpg)](https://youtu.be/Q3pcuhw2Nks?t=398) | [![Human avatars at a long wooden table overlooking the skyline](docs/episode-02.jpg)](https://youtu.be/jfLmGC8PsoI?t=312) | [![A virtual hand tipping a coffee cup over the redesigned table](docs/episode-03.jpg)](https://youtu.be/5s2bMSnWHIs?t=370) |
+| [Dec 17 · First meeting](https://youtu.be/Q3pcuhw2Nks) | [Dec 18 · A bigger room](https://youtu.be/jfLmGC8PsoI) | [Dec 19 · Who hired Lena?](https://youtu.be/5s2bMSnWHIs) |
 
-The interactive coffee cup and the assistant button appear in an experimental Quest 3 build. In the [four-person v0.2.0 release](https://github.com/antonganch/head-of-the-table/releases/tag/v0.2.0), you can [try a question without a microphone](#run-locally) or [ask Dot to pass the floor](#pass-the-floor-by-voice).
+Select a screenshot to jump to that moment, or a title to watch the full meeting. The conversations are in Russian. For English subtitles, turn on **CC** and choose **Settings → Subtitles/CC → Auto-translate → English** on YouTube.
 
-All three meetings are in Russian. For English subtitles on YouTube, turn on **CC** and choose **Settings → Subtitles/CC → Auto-translate → English**. YouTube translates the automatic Russian captions.
-
-![Four participants in a seaside boardroom](docs/room.jpg)
+**What you can run today** · The [v0.2.0 release](https://github.com/antonganch/head-of-the-table/releases/tag/v0.2.0) seats four participants. You can [try a typed question](#ask-your-first-question) or [pass the floor by voice](#pass-the-floor-by-voice). The six-seat room, interactive coffee cup and assistant button appear in experimental builds. Episode numbers follow the video series.
 
 **Early prototype for personal use.** The interface, speech recognition and voices are currently Russian. Documentation is in English. Tested on Apple Silicon with Python 3.9.6 and desktop Chrome. Quest 3 is the target headset. Immersive controls, microphone echo and frame rate still need hardware validation.
 
 ## Run locally
+
+![The public four-person boardroom on desktop](docs/room.jpg)
 
 Use a Mac with Git, Python 3.9–3.11, Node.js, curl and FFmpeg on PATH. On an Apple Silicon Mac with Homebrew you can install prerequisites with `brew install python@3.11 node ffmpeg git`. Follow the [ChatGPT setup guide](docs/chatgpt.md) before starting. Review the model terms below before downloading.
 
