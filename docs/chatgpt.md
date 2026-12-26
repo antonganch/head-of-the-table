@@ -23,7 +23,7 @@ The following check consumes a small amount of your Codex allowance.
 codex exec --ephemeral --skip-git-repo-check -s read-only "Reply with only OK. Do not use tools."
 ```
 
-After you receive OK, follow the [local setup steps](../README.md#run-locally). Then [ask your first question](../README.md#ask-your-first-question) to verify that the room can use the CLI. This sends a second request using the signed-in account.
+After you receive `OK`, [review the model terms](../README.md#license-and-dependencies) and [install the room](../README.md#install-the-room). If you already installed it, go straight to [starting the server](../README.md#start-the-server). Your [first typed question](../README.md#ask-your-first-question) sends a second request through the signed-in account.
 
 ## What leaves your computer
 

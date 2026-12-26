@@ -2,7 +2,7 @@
 
 Chair a morning briefing in a 3D boardroom. Point at a project lead, ask for an update, interrupt halfway through, then ask Dot to record who owns the next step. Give the newcomer a project and their new name will be above their seat when you return.
 
-[Connect your ChatGPT account](docs/chatgpt.md) · [Development diary](docs/diary.md) · [Changelog](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
+[Run on a Mac](#run-locally) · [Connect ChatGPT](docs/chatgpt.md) · [Development diary](docs/diary.md) · [Changelog](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
 
 ## How the room evolved
 
@@ -19,9 +19,15 @@ Select a screenshot to jump to that moment, or a title to watch the full meeting
 
 ## Run locally
 
-![The public four-person boardroom on desktop](docs/room.jpg)
+**Start on a Mac in Chrome.** You can type your first question without a headset or microphone. The [public release](https://github.com/antonganch/head-of-the-table/releases/tag/v0.2.0) has four participants and a Russian interface. See [how it differs from the videos](#how-the-room-evolved).
 
-Use a Mac with Git, Python 3.9–3.11, Node.js, curl and FFmpeg on PATH. On an Apple Silicon Mac with Homebrew you can install prerequisites with `brew install python@3.11 node ffmpeg git`. Follow the [ChatGPT setup guide](docs/chatgpt.md) before starting. Review the model terms below before downloading.
+1. **Check your tools.** You need Git, Python 3.9–3.11, Node.js, curl and FFmpeg on your PATH. On Apple Silicon with Homebrew, run `brew install python@3.11 node ffmpeg git`.
+2. **[Connect ChatGPT](docs/chatgpt.md#sign-in-on-the-host-computer).** The room uses the Codex CLI on your Mac. Once the connection test returns `OK`, continue below in the same terminal.
+3. **[Review the model terms](#license-and-dependencies)** before downloading the speech models (about 183 MiB before extraction).
+
+### Install the room
+
+If you use a different supported Python version, replace `python3.11` with its executable in the third command.
 
 ```sh
 git clone https://github.com/antonganch/head-of-the-table.git
@@ -31,8 +37,6 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python setup_models.py
 ```
-
-Use your installed Python executable in place of `python3.11` if needed. The model downloads total about 183 MiB before extraction.
 
 ### Start the server
 
@@ -45,6 +49,8 @@ Stop the server with Ctrl+C. Next time, open the repository folder in Terminal, 
 ### Ask your first question
 
 Choose **Только вымышленные факты** (fictional facts only). With the default data, click the **Atlas** button in the toolbar and paste **«Сколько мест осталось на экскурсию?»** into the text field. Press Enter. A Russian reply saying three places are left confirms the connection to ChatGPT. A local greeting alone does not. If the reply never arrives, see [connection troubleshooting](docs/chatgpt.md#troubleshooting).
+
+![The public four-person boardroom on desktop](docs/room.jpg)
 
 ## Chair your first meeting
 
