@@ -2,6 +2,20 @@
 
 [Project home](../README.md) · [Released changes](../CHANGELOG.md)
 
+## December 28, 2026 · What changed in a week?
+
+[Watch Episode 04 · A new teammate](https://youtu.be/o2qdInULSsk) · 10:53
+
+The meeting is in Russian. For English subtitles, turn on **CC** and choose **Settings → Subtitles/CC → Auto-translate → English**. YouTube translates the automatic Russian captions.
+
+In [Episode 03](https://youtu.be/5s2bMSnWHIs?t=370), the chair could tip the cup. [This time the coffee pours out](https://youtu.be/o2qdInULSsk?t=265). A stylist joins the team at [05:17](https://youtu.be/o2qdInULSsk?t=317). The larger team and the coffee interaction are still experimental.
+
+[![A view down the table with seven colleagues in Episode 04](episode-04.jpg)](https://youtu.be/o2qdInULSsk?t=556)
+
+Viewers asked for a steadier, sharper picture. The new recording runs at 1080p and 60 frames per second. The [side-by-side comparison](https://youtu.be/o2qdInULSsk?t=224) shows two different head movements, so it is easier to judge detail than stabilization.
+
+One moment you can try in [v0.2.0](https://github.com/antonganch/head-of-the-table/releases/tag/v0.2.0) is the [handoff at 00:32](https://youtu.be/o2qdInULSsk?t=32). Ask Dot a question, then [give the floor to the newcomer](../README.md#pass-the-floor-by-voice) with **«Пусть новичок сам ответит»**. Listen for who answers the original question.
+
 ## December 19, 2026 · What happens when you turn the cup upside down?
 
 [Watch Episode 03 · Who hired Lena?](https://youtu.be/5s2bMSnWHIs) · 10:57

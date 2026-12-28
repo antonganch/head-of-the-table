@@ -6,14 +6,15 @@ Chair a morning briefing in a 3D boardroom. Point at a project lead, ask for an 
 
 ## How the room evolved
 
-| 01 · Four robots | 02 · Six AI colleagues | 03 · Hands at work |
-| :--- | :--- | :--- |
-| [![Four robot avatars around a green table](docs/episode-01.jpg)](https://youtu.be/Q3pcuhw2Nks?t=398) | [![Human avatars at a long wooden table overlooking the skyline](docs/episode-02.jpg)](https://youtu.be/jfLmGC8PsoI?t=312) | [![A virtual hand tipping a coffee cup over the redesigned table](docs/episode-03.jpg)](https://youtu.be/5s2bMSnWHIs?t=370) |
-| [Dec 17 · First meeting](https://youtu.be/Q3pcuhw2Nks) | [Dec 18 · A bigger room](https://youtu.be/jfLmGC8PsoI) | [Dec 19 · Who hired Lena?](https://youtu.be/5s2bMSnWHIs) |
+| [01 · Four robots](https://youtu.be/Q3pcuhw2Nks) | [02 · Six AI colleagues](https://youtu.be/jfLmGC8PsoI) |
+| :--- | :--- |
+| [![Four robot avatars around a green table](docs/episode-01.jpg)](https://youtu.be/Q3pcuhw2Nks?t=398) | [![Human avatars at a long wooden table overlooking the skyline](docs/episode-02.jpg)](https://youtu.be/jfLmGC8PsoI?t=312) |
+| **[03 · Picking up the cup](https://youtu.be/5s2bMSnWHIs)** | **[04 · A new teammate](https://youtu.be/o2qdInULSsk)** |
+| [![A virtual hand tipping a coffee cup over the redesigned table](docs/episode-03.jpg)](https://youtu.be/5s2bMSnWHIs?t=370) | [![A raised virtual hand and seven colleagues around the table](docs/episode-04.jpg)](https://youtu.be/o2qdInULSsk?t=556) |
 
 Select a screenshot to jump to that moment, or a title to watch the full meeting. The conversations are in Russian. For English subtitles, turn on **CC** and choose **Settings → Subtitles/CC → Auto-translate → English** on YouTube.
 
-**What you can run today** · The [v0.2.0 release](https://github.com/antonganch/head-of-the-table/releases/tag/v0.2.0) seats four participants. You can [try a typed question](#ask-your-first-question) or [pass the floor by voice](#pass-the-floor-by-voice). The six-seat room, interactive coffee cup and assistant button appear in experimental builds. Episode numbers follow the video series.
+**What you can run today** · The [v0.2.0 release](https://github.com/antonganch/head-of-the-table/releases/tag/v0.2.0) seats four participants. You can [try a typed question](#ask-your-first-question) or [pass the floor by voice](#pass-the-floor-by-voice). The larger teams, interactive coffee cup and assistant button appear in experimental builds. Episode numbers follow the video series.
 
 **Early prototype for personal use.** The interface, speech recognition and voices are currently Russian. Documentation is in English. Tested on Apple Silicon with Python 3.9.6 and desktop Chrome. Quest 3 is the target headset. Immersive controls, microphone echo and frame rate still need hardware validation.
 
